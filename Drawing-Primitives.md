@@ -52,8 +52,6 @@ Bounds-checked version. Clamps `x` and `y` to the range `[1, screenSize-1]`. Use
 ### `putPixel(unsigned int x, unsigned int y, uint32_t color)`
 Bounds-checked version that also sets the draw color first.
 
-> **Tip:** Prefer `fastPutPixel` in tight loops where you know coordinates are valid. Use `putPixel` for user-driven or unchecked coordinates.
-
 ---
 
 ## Line drawing
@@ -75,8 +73,6 @@ Draws a **filled** rectangle with its top-left corner at `(x, y)` and the given 
 ```cpp
 win.drawRect(50, 50, 200, 100, 0x00FF00);   // green filled rectangle
 ```
-
-All widget draw routines use `drawRect` to paint their backgrounds and borders.
 
 ---
 
