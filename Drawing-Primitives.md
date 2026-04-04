@@ -27,7 +27,7 @@ Fills the entire renderer surface with a solid color. Internally calls `SDL_SetR
 Shorthand for `fill(0x000000)` — fills the frame with black.
 
 ### `render()`
-Presents the back buffer to the screen (`SDL_RenderPresent`). Must be called once per frame after all drawing is done.
+Presents the buffer to the screen (`SDL_RenderPresent`). Must be called once per frame after all drawing is done.
 
 ---
 
