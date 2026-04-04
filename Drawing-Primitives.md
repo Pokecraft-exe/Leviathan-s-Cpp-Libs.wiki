@@ -97,7 +97,7 @@ Renders a UTF-8 string using `TTF_RenderText_Blended`, converts the resulting su
 win.drawString("Score: 100", 10, 10, 0xFFFFFF);
 ```
 
-> **Note:** Because a new texture is created on every call, `drawString` is not suitable for high-frequency rendering of large amounts of text. Consider caching textures for performance-critical text.
+> **Note:** A <new texture is created on every call because of SDL3's text rendering method. `drawString` is not suitable for performance-critical text or static text. Consider using basic SDL's primitives on those.
 
 ---
 
